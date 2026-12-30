@@ -30,6 +30,6 @@
   },
   "homepage": "https://github.com/mike-engel/a11y-css-reset#readme",
   "devDependencies": {
-    "minify": "^4.1.2"
+    "minify": "^15.3.1"
   }
 }
